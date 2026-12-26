@@ -215,15 +215,6 @@
       font-size: 0.82rem;
       color: var(--charcoal);
     }
-    pre {
-      background: var(--navy-dark);
-      color: #E5F1EA;
-      padding: 0.85rem 1rem;
-      border-radius: 8px;
-      font-size: 0.84rem;
-      overflow-x: auto;
-      margin-top: 0.5rem;
-    }
     footer {
       text-align: center;
       color: var(--muted);
@@ -344,17 +335,6 @@
         <h4>SQLite History &amp; PDF Exports</h4>
         <p>Stores non-sensitive assessments locally with unique reference IDs, date/category filters, deletion controls, CSV exports, and branded ReportLab PDFs.</p>
       </div>
-    </div>
-
-    <h2 class="section-title">Run the Full Streamlit App Locally</h2>
-    <div class="card">
-      <pre>git clone https://github.com/Chayan1906/loan-checker-eligibility-analyzer.git
-cd loan-checker-eligibility-analyzer
-python -m venv .venv
-.venv\Scripts\activate      # macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-python -m modules.model_training
-streamlit run app.py</pre>
     </div>
 
     <div class="disclaimer">
