@@ -1,0 +1,123 @@
+{
+  "best_model_name": "Logistic Regression",
+  "dataset_source": "Synthetic Educational Dataset (Generated programmatically \u2014 NOT real bank applicant data)",
+  "dataset_rows": 1800,
+  "train_rows": 1440,
+  "test_rows": 360,
+  "positive_class_rate": 0.5106,
+  "missing_values_imputed": {
+    "education": 36,
+    "employment_years": 36,
+    "additional_income": 36,
+    "credit_score": 36
+  },
+  "trained_at": "2026-12-26 15:05 UTC",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9389,
+      "precision": 0.9451,
+      "recall": 0.9348,
+      "f1_score": 0.9399,
+      "roc_auc": 0.986,
+      "confusion_matrix": [
+        [
+          166,
+          10
+        ],
+        [
+          12,
+          172
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 0.9111,
+      "precision": 0.913,
+      "recall": 0.913,
+      "f1_score": 0.913,
+      "roc_auc": 0.9663,
+      "confusion_matrix": [
+        [
+          160,
+          16
+        ],
+        [
+          16,
+          168
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.9222,
+      "precision": 0.9149,
+      "recall": 0.9348,
+      "f1_score": 0.9247,
+      "roc_auc": 0.9796,
+      "confusion_matrix": [
+        [
+          160,
+          16
+        ],
+        [
+          12,
+          172
+        ]
+      ]
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "Post Loan Dti",
+      "importance": 5.4772
+    },
+    {
+      "feature": "Credit Score",
+      "importance": 3.0565
+    },
+    {
+      "feature": "Current Dti",
+      "importance": 1.244
+    },
+    {
+      "feature": "Estimated Emi",
+      "importance": 1.2383
+    },
+    {
+      "feature": "Employment Years",
+      "importance": 1.0366
+    },
+    {
+      "feature": "Loan To Income Ratio",
+      "importance": 0.9398
+    },
+    {
+      "feature": "Property Ownership Owned",
+      "importance": 0.5319
+    },
+    {
+      "feature": "Existing Debt",
+      "importance": 0.5116
+    },
+    {
+      "feature": "Gross Monthly Income",
+      "importance": 0.4375
+    },
+    {
+      "feature": "Monthly Income",
+      "importance": 0.4344
+    },
+    {
+      "feature": "Education High School",
+      "importance": 0.4218
+    },
+    {
+      "feature": "Education Post-Graduate",
+      "importance": 0.3463
+    }
+  ],
+  "label_mapping": {
+    "0": "Lower Estimated Eligibility",
+    "1": "Moderate / Higher Estimated Eligibility"
+  },
+  "warning": "Model trained solely on synthetic educational data. User applications are never fed back into training. Predictions are illustrative only."
+}
